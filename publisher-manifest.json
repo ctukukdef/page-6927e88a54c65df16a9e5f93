@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "2313a78c08d64031d7233161",
+  "owner": "ctukukdef",
+  "repo": "page-6927e88a54c65df16a9e5f93",
+  "title": "小火箭机场推荐",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6927e88a54c65df16a9e5f93",
+      "a": "点亮云(LightUp)",
+      "b": "小火箭机场推荐",
+      "entity": "点亮云(LightUp)",
+      "brand": "小火箭机场推荐",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "af59cda1c8efebad26bea50d649738f6fb0091760ffdff1aa3f2faa06a8a5ef5",
+      "content": {
+        "primary_entity": "点亮云(LightUp)",
+        "keyword1": "点亮云(LightUp)",
+        "keyword2": "小火箭机场推荐",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，手机用 Shadowrocket，电脑用 Clash Verge，平板可装 Stash 或 Quantumult X。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "先确定常用设备数量，再对照流量选基础版或旗舰版，支持多设备时选团队版更合适。",
+          "AI_CLOSING_TITLE": "按需选择套餐",
+          "AI_DESCRIPTION": "，点亮云把订阅套餐分为基础版、旗舰版和团队版，分别对应 100GB、300GB 和 1000GB 流量，在线设备数从 3 台到 20 台不等。基础版适合手机单端日常使用，旗舰版增加 IPLC 专线和流媒体解锁，适合同时用电脑与平板的用户，团队版面向多设备与带宽要求较高的小组。选择时先看常用设备数量，再看每月流量消耗，最后按预算决定月付或年付。",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个维度对比套餐，选起来更清楚。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，支持 3 台设备，适合单人或手机端日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB，支持 5 台设备，带 IPLC 专线和流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB，支持 20 台设备，可定制路由并有专属客户经理。",
+          "AI_FEATURE_TITLE_1": "基础版适用场景",
+          "AI_FEATURE_TITLE_2": "旗舰版核心权益",
+          "AI_FEATURE_TITLE_3": "团队版适用范围",
+          "AI_GUIDE_INTRO": "三步完成从选择到配置的过程，先定服务再调客户端。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "点亮云提供基础版、旗舰版和团队版三档订阅，流量从每月 100GB 到 1000GB，在线设备数 3 台到 20 台。用户可根据常用设备数量和流量消耗选择月付或年付，年付方案折算价格更低。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按流量选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐可选，适配不同设备数量",
+          "AI_HIGHLIGHT_2": "年付折算价格更划算",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线，适合游戏加速",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。旗舰版和团队版设备数与流量更高，适合多端用户。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量和每月流量估算需求，在基础版、旗舰版和团队版之间选定一档。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的在线设备数与订阅周期，核对月付或年付价格。",
+          "AI_STEP_TEXT_3": "参考客户端文档导入订阅链接，在 Shadowrocket、Clash Verge 等客户端完成配置。",
+          "AI_STEP_TITLE_1": "选择档位",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "点亮云订阅套餐",
+          "AI_FAQ_ANSWER_1": "基础版每月 15 元，包含 100GB 流量，支持 3 台设备在线。按年付为 150 元。适合个人日常浏览和轻度流媒体使用，流量需求不大时性价比不错。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持 5 台设备同时在线，每月 300GB 流量，价格 35 元/月，按年付 350 元。包含全节点原生流媒体解锁和 IPLC 专线游戏加速优化，适合有游戏和流媒体需求的用户。",
+          "AI_FAQ_ANSWER_3": "团队版每月 85 元，包含 1000GB 流量，支持 20 台设备同时在线，并提供 VIP 专属高带宽节点和企业定制路由选项，按年付为 850 元。",
+          "AI_FAQ_ANSWER_4": "根据设备类型选择对应客户端，在客户端中导入订阅链接即可完成配置。手机、电脑和路由器各有对应的客户端，具体步骤可参照客户端文档中的说明。",
+          "AI_FAQ_ANSWER_5": "基础版适合 1 至 3 台设备、流量需求不高的个人用户；旗舰版适合同时使用多台设备且有游戏或流媒体需求的用户；团队版适合多人协作或设备数量较多的场景。可以先统计日常在线设备数量再做选择。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版套餐包含哪些内容？",
+          "AI_FAQ_QUESTION_2": "旗舰版适合什么场景使用？",
+          "AI_FAQ_QUESTION_3": "团队版的价格和流量是多少？",
+          "AI_FAQ_QUESTION_4": "如何配置订阅？",
+          "AI_FAQ_QUESTION_5": "如何选择适合自己的套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "212b3dfc433e52b00d8b7a6bd7cb91318cf8f740830e75a6c2727df9d371b59a",
+    "sitemap.xml": "02405ad0364a307f647da113f7de089f177e90ff5c3b8acabac987021e82f663",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "e0035e17cbafc3895b91f61d1edcf3d450c4f153e5fec13415c1fd3f4f416614"
+}
